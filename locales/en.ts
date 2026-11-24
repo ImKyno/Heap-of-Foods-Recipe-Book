@@ -118,6 +118,7 @@ const en = {
       modloczh: "Translator - 简体中文",
       modlocvi: "Translator - Tiếng Việt",
       modlockr: "Translator - 한국어",
+      modlocua: "Translator - Українська",
     },
   },
 

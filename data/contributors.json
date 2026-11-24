@@ -15,6 +15,12 @@
     "badges": ["contributors.badges.modwiki"]
   },
   {
+    "name": "CookieV",
+    "image": "/icons/contributors/contributor_cookiev.png",
+    "badges": ["contributors.badges.contentcreator"],
+    "twitch": "https://www.twitch.tv/cookie_v"
+  },
+  {
     "name": "DemonRebuilt",
     "image": "/icons/contributors/contributor_demon_rebuilt.png",
     "badges": ["contributors.badges.contentcreator"],
@@ -109,6 +115,12 @@
     "twitch": "https://www.twitch.tv/nanahugs"
   },
   {
+    "name": "Pasta Prophet",
+    "image": "/icons/contributors/contributor_pasta_prophet.png",
+    "badges": ["contributors.badges.contentcreator"],
+    "twitch": "https://www.twitch.tv/pastaprophet_"
+  },
+  {
     "name": "Pep",
     "image": "/icons/contributors/contributor_pep.png",
     "badges": ["contributors.badges.donator", "contributors.badges.modartist"]
@@ -133,6 +145,11 @@
     "name": "Sir Eugene",
     "image": "/icons/contributors/contributor_sir_eugene.png",
     "badges": ["contributors.badges.donator"]
+  },
+  {
+    "name": "Vovanguarde",
+    "image": "/icons/contributors/contributor_vovanguarde.png",
+    "badges": ["contributors.badges.modlocua"]
   },
   {
     "name": "别偷我的小摸包 Lotic",

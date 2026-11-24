@@ -118,6 +118,7 @@ const vi = {
       modloczh: "Dịch Giả - 简体中文",
       modlocvi: "Dịch Giả - Tiếng Việt",
       modlockr: "Dịch Giả - 한국어",
+      modlocua: "Dịch Giả - Українська",
     },
   },
 
