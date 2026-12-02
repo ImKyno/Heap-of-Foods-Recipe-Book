@@ -108,6 +108,8 @@ const en = {
       donator: "Donator",
       topdonator: "Top Donator",
       contentcreator: "Content Creator",
+      secret: "The Fact Finder",
+      supporter: "Early Supporter",
       moddev: "Programmer",
       modartist: "Artist",
       modtester: "Beta Tester",

@@ -108,6 +108,8 @@ const vi = {
       donator: "Người Ủng Hộ",
       topdonator: "Người Ủng Hộ Hàng Đầu",
       contentcreator: "Nhà Sáng Tạo Nội Dung",
+      secret: "Công Cụ Tìm Kiếm Thông Tin",
+      supporter: "Người Ủng Hộ Từ Giai Đoạn Đầu",
       moddev: "Lập Trình Viên",
       modartist: "Họa Sĩ",
       modtester: "Người Thử Nghiệm Beta",

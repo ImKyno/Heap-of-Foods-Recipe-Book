@@ -2,7 +2,7 @@
   {
     "name": "adai1198",
     "image": "/icons/contributors/contributor_adai1198.png",
-    "badges": ["contributors.badges.donator", "contributors.badges.moddev"]
+    "badges": ["contributors.badges.donator", "contributors.badges.moddev", "contributors.badges.supporter"]
   },
   {
     "name": "alisonetc",
@@ -30,7 +30,7 @@
   {
     "name": "Dmitry Grach",
     "image": "/icons/contributors/contributor_dmitry.png",
-    "badges": ["contributors.badges.modguide"]
+    "badges": ["contributors.badges.modguide", "contributors.badges.supporter", "contributors.badges.secret"]
   },
   {
     "name": "Dr_Brzeszczot",
@@ -40,8 +40,8 @@
   {
     "name": "Eventide",
     "image": "/icons/contributors/contributor_eventide.png",
-    "badges": ["contributors.badges.donator", "contributors.badges.modtester", "contributors.badges.modwiki", 
-    "contributors.badges.modlocpt"]
+    "badges": ["contributors.badges.donator", "contributors.badges.modtester", "contributors.badges.supporter",
+    "contributors.badges.modwiki", "contributors.badges.modlocpt"]
   },
   {
     "name": "Fliphe",
@@ -51,7 +51,7 @@
   {
     "name": "Francierton Games",
     "image": "/icons/contributors/contributor_francierton_games.png",
-    "badges": ["contributors.badges.modguide", "contributors.badges.contentcreator"],
+    "badges": ["contributors.badges.modguide", "contributors.badges.contentcreator", "contributors.badges.supporter"],
     "youtube": "https://www.youtube.com/@franciertongames/"
   },
   {
@@ -79,7 +79,7 @@
   {
     "name": "Leonidas IV 💀",
     "image": "/icons/contributors/contributor_leonidasiv.png",
-    "badges": ["contributors.badges.moddev"]
+    "badges": ["contributors.badges.donator", "contributors.badges.moddev", "contributors.badges.supporter"]
   },
   {
     "name": "LeWasp",
@@ -98,6 +98,11 @@
     "badges": ["contributors.badges.donator"]
   },
   {
+    "name": "meboosta",
+    "image": "/icons/contributors/contributor_meboosta.gif",
+    "badges": ["contributors.badges.supporter"]
+  },
+  {
     "name": "Milanjorim7",
     "image": "/icons/contributors/contributor_milanjorim7.png",
     "badges": ["contributors.badges.modartist"],
@@ -106,13 +111,18 @@
   {
     "name": "Mina",
     "image": "/icons/contributors/contributor_mina.png",
-    "badges": ["contributors.badges.donator"]
+    "badges": ["contributors.badges.donator", "contributors.badges.supporter"]
   },
   {
     "name": "NanaHugs 💕",
     "image": "/icons/contributors/contributor_nanahugs.png",
-    "badges": ["contributors.badges.donator"],
+    "badges": ["contributors.badges.donator", "contributors.badges.contentcreator"],
     "twitch": "https://www.twitch.tv/nanahugs"
+  },
+  {
+    "name": "Nuka-Cherry",
+    "image": "/icons/contributors/contributor_nuka_cherry.png",
+    "badges": ["contributors.badges.donator", "contributors.badges.modtester", "contributors.badges.supporter"]
   },
   {
     "name": "Pasta Prophet",
@@ -123,7 +133,8 @@
   {
     "name": "Pep",
     "image": "/icons/contributors/contributor_pep.png",
-    "badges": ["contributors.badges.donator", "contributors.badges.modartist"]
+    "badges": ["contributors.badges.donator", "contributors.badges.modartist", "contributors.badges.supporter",
+    "contributors.badges.secret"]
   },
   {
     "name": "Raccoon",
@@ -133,7 +144,7 @@
   {
     "name": "Rodra",
     "image": "/icons/contributors/contributor_rodra.png",
-    "badges": ["contributors.badges.donator"]
+    "badges": ["contributors.badges.donator", "contributors.badges.supporter"]
   },
   {
     "name": "Saikuno",

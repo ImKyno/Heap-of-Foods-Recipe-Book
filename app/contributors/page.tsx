@@ -17,6 +17,8 @@ import {
   faBookAtlas,
   faLanguage,
   faBookBookmark,
+  faBurger,
+  faPuzzlePiece,
 } from "@fortawesome/free-solid-svg-icons";
 
 interface Contributor {
@@ -32,7 +34,9 @@ interface Contributor {
 const BADGE_ICONS: Record<string, any> = {
   "contributors.badges.donator": faMedal,
   "contributors.badges.topdonator": faPiggyBank,
+  "contributors.badges.chatter": faBurger,
   "contributors.badges.contentcreator": faVideo,
+  "contributors.badges.secret": faPuzzlePiece,
   "contributors.badges.moddev": faCode,
   "contributors.badges.modtester": faFlask,
   "contributors.badges.modartist": faPalette,
@@ -49,7 +53,9 @@ const BADGE_ICONS: Record<string, any> = {
 const BADGE_COLORS: Record<string, string> = {
   "contributors.badges.donator": "#ef4444",
   "contributors.badges.topdonator": "#278a45",
+  "contributors.badges.chatter": "#303134",
   "contributors.badges.contentcreator": "#3b82f6",
+  "contributors.badges.secret": "#222c4c",
   "contributors.badges.moddev": "#f9a20c",
   "contributors.badges.modtester": "#fe45d6",
   "contributors.badges.modartist": "#a855f7",

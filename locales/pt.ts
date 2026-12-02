@@ -108,6 +108,8 @@ const pt = {
       donator: "Doador",
       topdonator: "Top Doador",
       contentcreator: "Criador de Conteúdo",
+      secret: "Descobridor de Fatos",
+      supporter: "Apoiador",
       moddev: "Desenvolvedor",
       modartist: "Artista",
       modteste: "Beta Tester",
